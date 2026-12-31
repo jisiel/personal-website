@@ -19,6 +19,15 @@ layout: layouts/base.njk
     </ul>
   </section>
 
+  <section aria-labelledby="projects-heading">
+    <h2 id="projects-heading" class="section-label">{{ links.projectsHeading }}</h2>
+    <p>{{ links.hemmaUi.body }}</p>
+    <ul class="contact-list">
+      <li><a href="{{ site.links.hemmaUi }}" rel="external noopener">{{ links.hemmaUi.siteLabel }}</a></li>
+      <li><a href="{{ site.links.hemmaUiCode }}" rel="external noopener">{{ links.hemmaUi.codeLabel }}</a></li>
+    </ul>
+  </section>
+
   <section aria-labelledby="publications-heading">
     <h2 id="publications-heading" class="section-label">{{ links.publicationsHeading }}</h2>
     <ul class="contact-list">
