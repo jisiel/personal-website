@@ -44,7 +44,7 @@ personal-website/
     index.njk / index.11tydata.js    # Identity lede, current work, leadership, editorial note, CV/links/email; writing list when posts are public
     about.njk / about.11tydata.js    # CV page; public URLs /cv/ and /en/cv/
     now.njk / now.11tydata.js        # Current focus as short paragraphs; /nu/ and /en/now/
-    links.njk / links.11tydata.js    # Public profiles directory; /lankar/ and /en/links/
+    links.njk / links.11tydata.js    # Public profiles, projects and publications; /lankar/ and /en/links/
     blog/
       index.njk / index.11tydata.js   # Public URLs: /tankar/ and /en/thoughts/; production removes the index when that language wrote no posts
       posts/

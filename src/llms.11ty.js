@@ -70,7 +70,7 @@ ${site.name} is a ${en.site.title.toLowerCase()} in ${en.site.location}. The sit
 - [CV (Swedish)](${cvSv}): Same content in Swedish
 ${thoughtPages ? `${thoughtPages}\n` : ""}- [Now (English)](${now}): Current focus and learning
 - [Now (Swedish)](${nowSv}): Same snapshot in Swedish
-- [Links (English)](${links}): Public profiles and publications
+- [Links (English)](${links}): Public profiles, projects, and publications
 - [Links (Swedish)](${linksSv}): Same directory in Swedish
 
 ## Feeds and discovery
