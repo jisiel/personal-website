@@ -3,7 +3,7 @@ title: What keeps me absorbed in the work?
 description: Someone wondered how you can still get absorbed in your work when AI writes the code. My answer starts with a spreadsheet and a simple macro.
 date: 2027-01-01
 lang: en
-i18nKey: fastna-i-jobbet
+i18nKey: what-keeps-me-absorbed
 permalink: /en/thoughts/what-keeps-me-absorbed/
 ---
 
