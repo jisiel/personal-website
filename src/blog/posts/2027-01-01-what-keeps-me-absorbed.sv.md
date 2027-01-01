@@ -7,7 +7,7 @@ i18nKey: what-keeps-me-absorbed
 permalink: /tankar/fastna-i-jobbet/
 ---
 
-För några veckor sedan läste jag en kommentar:
+För några veckor sedan fick jag en kommentar som fastnade hos mig:
 
 > Jag fattar inte hur man kan fastna i jobbet längre. Det är så tråkigt med AI.
 
@@ -29,10 +29,10 @@ Jag tror inte att de som älskar själva hantverket och jag egentligen är så o
 
 ---
 
-Vad är det då som får mig att fastna i jobbet när andra tycker att AI gjort det tråkigt? En eftermiddag satt jag och experimenterade med hur en AI-agent kunde hjälpa till med en daglig uppgift i teamet. Jag ville ge agenten en skill vi kunde anropa, så att den tog sig an uppgiften, grupperade det den hittade och föreslog vad vi kunde göra.
+Vad är det då som får mig att fastna i jobbet när andra tycker att AI gjort det tråkigt? En eftermiddag satt jag och experimenterade med hur en AI-agent kunde hjälpa oss att undersöka larmen från våra tjänster, något som görs i teamet varje dag. Jag ville ge agenten en skill vi kunde anropa, så att den tog sig an uppgiften, grupperade det den hittade och föreslog vad vi kunde göra.
 
 Första versionen var långsam. Jag frågade agenten varför den arbetade som den gjorde och bad den arbeta snabbare. Nästa version gick bättre, men den ställde för få frågor till mig och jag förstod inte hur jag skulle använda den. Så jag bad den ta ett varv till.
 
 Den här gången gav den mig alternativ för hur jag ville styra arbetet och ställde följdfrågor när jag körde fast. Det tog mindre tid, och agenten började föreslå saker som jag tidigare hade behövt be om.
 
-Jag hade kommit fram till vad jag faktiskt behövde. Och jag hade fastnat i jobbet.
+Jag hade kommit fram till vad jag faktiskt behövde. Tiden hade försvunnit iväg, precis som när jag satt med gitarren på gymnasiet. Jag hade fastnat i jobbet.

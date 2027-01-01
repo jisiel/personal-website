@@ -7,7 +7,7 @@ i18nKey: what-keeps-me-absorbed
 permalink: /en/thoughts/what-keeps-me-absorbed/
 ---
 
-A few weeks ago I read a comment:
+A few weeks ago I got a comment that stuck with me:
 
 > I don't understand how anyone can get absorbed in work anymore. AI makes it so boring.
 
@@ -29,10 +29,10 @@ I don't think those who love the craft and I are really at odds. They like solvi
 
 ---
 
-So what is it that keeps me absorbed in the work when others feel AI has made the job boring? One afternoon I was experimenting with how an AI agent could help with a daily task in the team. I wanted to give the agent a skill we could call on, so it could take on the task, group what it found and suggest what we might do.
+So what is it that keeps me absorbed in the work when others feel AI has made the job boring? One afternoon I was experimenting with how an AI agent could help us investigate the alerts from our services, something the team does every day. I wanted to give the agent a skill we could call on, so it could take on the task, group what it found and suggest what we might do.
 
 The first version was slow. I asked the agent why it was working the way it was and asked it to work faster. The next version went better, but it didn't ask me enough questions and I couldn't work out how to use it. So I asked it to take another pass.
 
 This time it gave me options for how I wanted to steer the work and asked follow-up questions when I got stuck. It took less time, and the agent started suggesting things I'd previously had to ask for.
 
-I'd worked out what I actually needed. And I'd got absorbed in the work.
+I'd worked out what I actually needed. Time had slipped away, just like when I sat with my guitar at upper secondary school. I'd got absorbed in the work.
