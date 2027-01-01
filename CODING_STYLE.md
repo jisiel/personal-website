@@ -23,7 +23,7 @@
 - Prefer semantic class names tied to structure (`.hero`, `.post-list`) over utility soup.
 
 ## Content edits
-- New blog post: add `src/blog/posts/slug.md` (and translation twin) with `lang` + matching `i18nKey`, then `npm run build`. The post layout comes from `src/blog/posts/posts.json`. Write the post yourself — do not publish AI-authored posts.
+- New blog post: add `src/blog/posts/YYYY-MM-DD-key.sv.md` (and the `.en.md` twin) with `lang` + matching `i18nKey`. The date is the post's `date`, `key` is its `i18nKey`, and the public URL comes only from `permalink`, then `npm run build`. The post layout comes from `src/blog/posts/posts.json`. Write the post yourself — do not publish AI-authored posts.
 - UI/page text: edit `src/_data/copy.js`.
 - Site-wide name/links: edit `src/_data/site.json` only.
 - Prose voice: use `.cursor/skills/human-writing/` when drafting or revising copy. Prefer straight ASCII quotes/apostrophes in source; keep specifics; avoid AI vocabulary, slogan triads, and significance puffery.
