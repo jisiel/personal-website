@@ -4,7 +4,7 @@ description: Someone wondered how you can still get absorbed in your work when A
 date: 2027-01-01
 lang: en
 i18nKey: fastna-i-jobbet
-permalink: /en/thoughts/what-keeps-me-absorbed-in-the-work/
+permalink: /en/thoughts/what-keeps-me-absorbed/
 ---
 
 A few weeks ago I read a comment:

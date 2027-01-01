@@ -4,7 +4,7 @@ description: Någon undrade hur man fortfarande kan bli uppslukad av jobbet när
 date: 2027-01-01
 lang: sv
 i18nKey: fastna-i-jobbet
-permalink: /tankar/vad-far-mig-att-fastna-i-jobbet/
+permalink: /tankar/fastna-i-jobbet/
 ---
 
 För några veckor sedan läste jag en kommentar:
