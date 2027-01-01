@@ -3,8 +3,8 @@ title: Vad får mig att fastna i jobbet?
 description: Någon undrade hur man fortfarande kan bli uppslukad av jobbet när AI skriver koden. Mitt svar börjar med ett kalkylblad och ett enkelt makro.
 date: 2027-01-01
 lang: sv
-i18nKey: vad-jag-fastnar-i
-permalink: /tankar/vad-jag-fastnar-i/
+i18nKey: fastna-i-jobbet
+permalink: /tankar/vad-far-mig-att-fastna-i-jobbet/
 ---
 
 För några veckor sedan läste jag en kommentar:
