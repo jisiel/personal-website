@@ -6,6 +6,7 @@ personal-website/
   .cursor/
     skills/
       human-writing/           # Anti-AI-tell writing skill (SKILL.md + reference.md)
+  AGENTS.md                    # Agent note: site instructions are not all in this repository
   CODING_STYLE.md              # Naming and conventions
   PROJECT_STRUCTURE.md         # This file
   README.md                    # Site, stack, build, preview, Markdown post formatting, GitHub Pages + domain
