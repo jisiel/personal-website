@@ -29,7 +29,7 @@ Writes the finished files to `dist/`. `npm run serve` includes drafts and posts 
 | UI and page copy (Swedish and English) | [`src/_data/copy.js`](src/_data/copy.js) |
 | Fixed page URLs | [`src/_data/routes.json`](src/_data/routes.json) |
 | Now page | `now` in [`src/_data/copy.js`](src/_data/copy.js), including the `updated` line |
-| Blog posts | `src/blog/posts/*.md` with `title`, `description`, `date`, `lang`, a shared `i18nKey`, and a language-specific `permalink`. The layout comes from `posts.json` |
+| Blog posts | `src/blog/posts/YYYY-MM-DD-key.{sv,en}.md` with `title`, `description`, `date`, `lang`, a shared `i18nKey`, and a language-specific `permalink`. The layout comes from `posts.json` |
 | Draft | `draft: true` in front matter |
 | Scheduled post | Set `date` in the future, without `draft`. A daily GitHub Actions rebuild publishes it on that day |
 | Feeds | `/feed.xml` (Swedish) and `/en/feed.xml` (English) |

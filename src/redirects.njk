@@ -1,0 +1,20 @@
+---
+pagination:
+  data: redirects
+  size: 1
+  alias: redirect
+permalink: "{{ redirect.from }}"
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="{{ redirect.lang }}">
+<head>
+  <meta charset="utf-8">
+  <title>{{ site.name }}</title>
+  <meta http-equiv="refresh" content="0; url={{ redirect.to | url }}">
+  <link rel="canonical" href="{{ site.url }}{{ redirect.to }}">
+</head>
+<body>
+  <p><a href="{{ redirect.to | url }}">{{ site.url }}{{ redirect.to }}</a></p>
+</body>
+</html>

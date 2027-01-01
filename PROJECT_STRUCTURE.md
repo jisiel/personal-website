@@ -22,6 +22,7 @@ personal-website/
     _data/
       site.json                # Shared identity (name, links)
       locales.js               # ["sv", "en"]
+      redirects.json           # Old URLs and where they now lead
       routes.json              # Public URLs per page and language
       copy.js                  # UI + page copy per language
     _includes/
@@ -36,6 +37,7 @@ personal-website/
     favicon.svg
     google*.html                 # Search Console verification file(s), copied to dist root
     CNAME                        # Custom domain, copied to dist/CNAME
+    redirects.njk              # Meta-refresh page at each old URL in redirects.json
     feed.11ty.js               # /feed.xml and /en/feed.xml
     sitemap.11ty.js            # /sitemap.xml
     robots.11ty.js             # /robots.txt (+ pointer to llms.txt)
